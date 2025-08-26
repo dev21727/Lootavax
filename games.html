@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newest Games – Lootavax</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="navbar">
+      <div class="logo">🧠 Lootavax</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="homepage.html">Home</a></li>
+          <li><a href="chat.html">Chat</a></li>
+          <li><a href="homepage.html#countdown">Countdown</a></li>
+          <li><a href="games.html">releases</a></li>
+          <li><a href="games.html">Games</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="hero">
+    <h1>🎮 Explore the Newest Game Releases</h1>
+    <p>All upcoming titles from September to December 2025</p>
+  </section>
+
+  <!-- Releases Grid -->
+  <section class="releases" id="releases">
+    <h2>📅 Upcoming Game Releases</h2>
+    <div class="release-grid">
+      <div class="release-card">
+        <h3>Hirogami</h3>
+        <p><strong>Release:</strong> 3 September 2025</p>
+        <p><strong>Platform:</strong> PC, PlayStation 5</p>
+      </div>
+      <div class="release-card">
+        <h3>Silent Hill f</h3>
+        <p><strong>Release:</strong> 25 September 2025</p>
+        <p><strong>Platform:</strong> PS5, PC</p>
+      </div>
+      <div class="release-card">
+        <h3>Ghost of Yōtei</h3>
+        <p><strong>Release:</strong> 2 October 2025</p>
+        <p><strong>Platform:</strong> PS5, Xbox Series X|S, PC</p>
+      </div>
+      <div class="release-card">
+        <h3>Battlefield 6</h3>
+        <p><strong>Release:</strong> 10 October 2025</p>
+        <p><strong>Platform:</strong> PS5, Xbox Series X|S, PC</p>
+      </div>
+      <div class="release-card">
+        <h3>Pokémon Legends: Z-A</h3>
+        <p><strong>Release:</strong> 16 October 2025</p>
+        <p><strong>Platform:</strong> Switch 2</p>
+      </div>
+      <div class="release-card">
+        <h3>Call of Duty: Black Ops 7</h3>
+        <p><strong>Release:</strong> 14 November 2025</p>
+        <p><strong>Platform:</strong> PS5, Xbox Series X|S, PC</p>
+      </div>
+      <div class="release-card">
+        <h3>Escape From Tarkov 1.0</h3>
+        <p><strong>Release:</strong> 15 November 2025</p>
+        <p><strong>Platform:</strong> PC</p>
+      </div>
+      <div class="release-card">
+        <h3>Octopath Traveler 0</h3>
+        <p><strong>Release:</strong> 4 December 2025</p>
+        <p><strong>Platform:</strong> Switch, PC</p>
+      </div>
+    </div>
+
+    <section class="vote-section" id="vote">
+  <h2>🗳️ What game release are you hyped up the most for?</h2>
+  <div class="vote-options">
+    <button class="vote-btn" data-game="Hirogami">Hirogami</button>
+    <button class="vote-btn" data-game="Silent Hill f">Silent Hill f</button>
+    <button class="vote-btn" data-game="Ghost of Yōtei">Ghost of Yōtei</button>
+    <button class="vote-btn" data-game="Black Ops 7">Call of Duty: Black Ops 7</button>
+    <button class="vote-btn" data-game="Octopath Traveler 0">Octopath Traveler 0</button>
+  </div>
+  <div id="vote-feedback"></div>
+</section>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Lootavax. All rights reserved.</p>
+  </footer>
+
+  <script>
+  const buttons = document.querySelectorAll(".vote-btn");
+  const feedback = document.getElementById("vote-feedback");
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const game = button.getAttribute("data-game");
+      feedback.innerHTML = `✅ Your vote for <strong>${game}</strong> is registerd!`;
+    });
+  });
+</script>
+
+</body>
+</html>
+
+<style>
+    .vote-section {
+  background-color: #1f1f1f;
+  padding: 50px 20px;
+  max-width: 700px;
+  margin: 60px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00ffcc;
+  text-align: center;
+}
+
+.vote-section h2 {
+  font-size: 28px;
+  color: #00ffcc;
+  margin-bottom: 30px;
+  text-shadow: 0 0 8px #00ffcc;
+}
+
+.vote-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.vote-btn {
+  background-color: #121212;
+  color: #f0f0f0;
+  border: 2px solid #00ffcc;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 204, 0.2);
+}
+
+.vote-btn:hover {
+  background-color: #00ffcc;
+  color: #121212;
+  transform: scale(1.05);
+}
+
+#vote-feedback {
+  font-size: 16px;
+  color: #ccc;
+  margin-top: 10px;
+}
+
+    /* === Global Styles === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+/* === Navigation Bar === */
+header {
+  background-color: #1a1a1a;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 0 20px rgba(0, 255, 204, 0.2);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #00ffcc;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px #00ffcc;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #f0f0f0;
+  font-weight: 600;
+  font-size: 16px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #00ffcc;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #00ffcc;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* === Hero Section === */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1f1f1f, #2a2a2a);
+  box-shadow: inset 0 0 30px rgba(0, 255, 204, 0.1);
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #00ffcc;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+/* === Releases Section === */
+.releases {
+  padding: 60px 20px;
+  background-color: #1f1f1f;
+  border-top: 2px solid #00ffcc;
+  box-shadow: inset 0 0 20px rgba(0, 255, 204, 0.1);
+  text-align: center;
+}
+
+.releases h2 {
+  font-size: 32px;
+  color: #00ffcc;
+  margin-bottom: 40px;
+  text-shadow: 0 0 8px #00ffcc;
+}
+
+.release-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.release-card {
+  background-color: #121212;
+  border-left: 4px solid #00ffcc;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.release-card:hover {
+  transform: scale(1.03);
+}
+
+.release-card h3 {
+  color: #00ffcc;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.release-card p {
+  color: #ccc;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* === Footer === */
+footer {
+  background-color: #1f1f1f;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #888;
+  border-top: 2px solid #333;
+}
+
+</style>
